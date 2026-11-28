@@ -1,9 +1,42 @@
 const filters=document.querySelectorAll('[data-filter]');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button))});document.querySelectorAll('[data-type]').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.type!==button.dataset.filter})}));
 let mood=0;document.getElementById('remix').addEventListener('click',()=>{mood=(mood+1)%3;document.querySelector('.original-playground').dataset.mood=String(mood)});
 document.getElementById('lead-form').addEventListener('submit',event=>{event.preventDefault();const business=document.getElementById('business').value.trim();if(!business){document.getElementById('business').setCustomValidity('Please enter your business name.');document.getElementById('business').reportValidity();return}const service=document.getElementById('service').value;const link=document.getElementById('link').value.trim();const message=`Hi Vijay! I’d love a free design preview.\n\nBusiness: ${business}\nLooking for: ${service}${link?'\nWebsite / Instagram: '+link:''}\n\nWhat would you suggest for my business?`;window.location.href='https://wa.me/919041961669?text='+encodeURIComponent(message)});document.getElementById('business').addEventListener('input',e=>e.target.setCustomValidity(''));
-const sticky=document.querySelector('.mobile-cta');const contactObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>sticky.classList.toggle('hide',entry.isIntersecting))},{threshold:.05});contactObserver.observe(document.getElementById('contact'));document.getElementById('back-top').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})});document.getElementById('year').textContent=new Date().getFullYear();
+const sticky = document.querySelector('.mobile-cta');
+const hero = document.querySelector('.studio-hero');
+const contact = document.getElementById('contact');
+const stickyBlockers = new Set([hero]);
+const stickyObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) stickyBlockers.add(entry.target);
+    else stickyBlockers.delete(entry.target);
+  });
+  sticky.classList.toggle('hide', stickyBlockers.size > 0);
+}, { threshold: .05 });
+stickyObserver.observe(hero);
+stickyObserver.observe(contact);
+document.getElementById('back-top').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})});document.getElementById('year').textContent=new Date().getFullYear();
 
-const themeButton=document.getElementById('theme-toggle');function syncTheme(){const night=document.documentElement.dataset.theme==='night';themeButton.setAttribute('aria-pressed',String(night));themeButton.setAttribute('aria-label',night?'Switch to day view':'Switch to night view');themeButton.innerHTML='<span aria-hidden="true">'+(night?'☀':'☾')+'</span><span class="theme-label">'+(night?'Day':'Night')+'</span>'}syncTheme();themeButton.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='night'?'day':'night';document.documentElement.dataset.theme=next;try{localStorage.setItem('vijay-theme',next)}catch(e){}syncTheme()});
+const themeButton = document.getElementById('theme-toggle');
+function syncTheme() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  themeButton.setAttribute('aria-pressed', String(dark));
+  themeButton.setAttribute('aria-label', dark ? 'Switch to day view' : 'Switch to night view');
+  themeButton.querySelector('[aria-hidden]').textContent = dark ? '☀' : '☾';
+  themeButton.querySelector('.theme-label').textContent = dark ? 'Day' : 'Night';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#090909' : '#fcf8f5';
+}
+syncTheme();
+themeButton.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try {
+    localStorage.setItem('design-studio-theme', next);
+  } catch (error) {
+    // The current page can still switch themes.
+  }
+  syncTheme();
+});
+
 const motionButton=document.getElementById('motion-toggle');const designLoop=document.querySelector('.design-loop');motionButton.addEventListener('click',()=>{const paused=designLoop.classList.toggle('is-paused');motionButton.textContent=paused?'▶':'Ⅱ';motionButton.setAttribute('aria-label',paused?'Play design animation':'Pause design animation')});const loopObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting){designLoop.classList.add('offscreen')}else{designLoop.classList.remove('offscreen')}}));loopObserver.observe(designLoop);
 // Scroll position changes only a small horizontal offset; visitors keep native scrolling.
 const showcases=[...document.querySelectorAll('[data-parallax]')];const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');const parallaxButton=document.getElementById('parallax-toggle');let parallaxOff=false,parallaxFrame=0;const activeShowcases=new Set();function renderParallax(){parallaxFrame=0;if(parallaxOff||motionPreference.matches)return;const vh=window.innerHeight;activeShowcases.forEach(section=>{const view=section.querySelector('.showcase-viewport'),track=section.querySelector('.showcase-track'),rect=section.getBoundingClientRect();const progress=Math.max(0,Math.min(1,(vh-rect.top)/(vh+rect.height)));const travel=Math.min(Math.max(0,track.scrollWidth-view.clientWidth-35),view.clientWidth*(innerWidth<761?.55:.38));const x=section.dataset.parallax==='right'?-travel*(1-progress):-travel*progress;track.style.setProperty('--parallax-x',x.toFixed(1)+'px')})}function requestParallax(){if(!parallaxFrame)parallaxFrame=requestAnimationFrame(renderParallax)}const showcaseObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>entry.isIntersecting?activeShowcases.add(entry.target):activeShowcases.delete(entry.target));requestParallax()},{rootMargin:'80px'});showcases.forEach(section=>{showcaseObserver.observe(section);const view=section.querySelector('.showcase-viewport');section.querySelector('.scroll-prev').addEventListener('click',()=>view.scrollBy({left:-view.clientWidth*.75,behavior:motionPreference.matches?'instant':'smooth'}));section.querySelector('.scroll-next').addEventListener('click',()=>view.scrollBy({left:view.clientWidth*.75,behavior:motionPreference.matches?'instant':'smooth'}))});window.addEventListener('scroll',requestParallax,{passive:true});window.addEventListener('resize',requestParallax,{passive:true});motionPreference.addEventListener('change',requestParallax);parallaxButton.addEventListener('click',()=>{parallaxOff=!parallaxOff;document.documentElement.classList.toggle('motion-off',parallaxOff);parallaxButton.textContent=parallaxOff?'Motion off':'Motion on';parallaxButton.setAttribute('aria-label',parallaxOff?'Turn on scroll effects':'Turn off scroll effects');parallaxButton.setAttribute('aria-pressed',String(parallaxOff));requestParallax()});

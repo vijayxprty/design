@@ -1,0 +1,31 @@
+.studio-cursor {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--paper) 36%, transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .16s, scale .2s;
+}
+
+.studio-cursor::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.studio-cursor.is-visible { opacity: 1; }
+.studio-cursor.is-interactive { scale: 1.25; }
+
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  .studio-cursor { display: none; }
+}
