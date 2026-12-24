@@ -50,7 +50,7 @@ raw=[
 ('52','Daman','दमन','25+26','UT','map','2011 figures combine the two then-separate UTs','2011 के दो अलग केंद्र शासित प्रदेशों के आँकड़े जोड़े गए हैं')]
 extra={'11':[('Dharamshala','धर्मशाला','Second capital','दूसरी राजधानी','hp')], '12':[('Jammu','जम्मू','Winter capital','शीतकालीन राजधानी','jk')], '16':[('Nagpur','नागपुर','Second capital','दूसरी राजधानी','mh')], '39':[('Gairsain','गैरसैंण','Summer capital','ग्रीष्मकालीन राजधानी','uk')],'41':[('Kargil','कारगिल','Joint capital','संयुक्त राजधानी','kargil')]}
 labels={'12':('Summer capital','ग्रीष्मकालीन राजधानी'),'39':('Temporary capital','अस्थायी राजधानी'),'41':('Joint capital','संयुक्त राजधानी')}
-alias={'13':['Keralam','केरलम'],'01':['Port Blair','पोर्ट ब्लेयर','Andaman and Nicobar Islands'],'33':['Panjim'],'07':['NCT of Delhi','Delhi NCR','New Delhi'],'02':['Amarāvati'],'19':['Bangalore'],'28':['Calcutta'],'12':['Jammu & Kashmir','J&K']}
+alias={'13':['Keralam','केरलम'],'01':['Port Blair','पोर्ट ब्लेयर','Andaman and Nicobar Islands'],'33':['Panjim'],'07':['NCT of Delhi','New Delhi'],'02':['Amarāvati'],'19':['Bangalore'],'28':['Calcutta'],'12':['Jammu & Kashmir','J&K']}
 profiles={}
 for key,en,hi,cs,kind,s,n,nh in raw:
  k='IN.'+key; names=[en,hi]; role=labels.get(key,('Capital','राजधानी'))
