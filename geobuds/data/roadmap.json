@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "title": "Earth fundamentals",
+    "items": [
+      "Earth's formation and geological age",
+      "Shape, size and circumference",
+      "Rotation and revolution",
+      "Day/night and seasons",
+      "Geographic versus magnetic poles",
+      "Latitude and longitude",
+      "Equator, tropics and polar circles",
+      "Hemispheres and their significance",
+      "Earth's atmosphere and layers",
+      "Gravity and conditions supporting life"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Continents and geographic regions",
+    "items": [
+      "The seven-continent model and alternative models",
+      "Asia's subregions",
+      "European geographic and political regions",
+      "Africa's five broad regions",
+      "North and South America",
+      "Australia versus Oceania",
+      "Antarctica, research stations and treaty status",
+      "Transcontinental countries",
+      "Arctic and Antarctic regions",
+      "Regions such as Balkans, Levant, Caribbean and Central Asia"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Complete country profiles",
+    "items": [
+      "Sovereign states and recognition status",
+      "Dependencies, territories and special administrative regions",
+      "Official and common country names",
+      "National capitals and multiple capitals",
+      "Country name origins",
+      "National flags and symbolism",
+      "National emblems, animals and flowers",
+      "Independence dates and founding events",
+      "Land area, borders and neighbours",
+      "Official country codes, domains and phone codes"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Administrative hierarchy",
+    "items": [
+      "Country → state/province hierarchy",
+      "Union territories and autonomous regions",
+      "Counties and districts",
+      "Divisions and subdivisions",
+      "Tehsils, talukas and blocks",
+      "Municipalities and municipal corporations",
+      "Panchayats and gram panchayats",
+      "Towns, villages, hamlets and settlements",
+      "Special capital and shared-capital relationships",
+      "Cross-links for places with multiple names or jurisdictions"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "State and provincial profiles",
+    "items": [
+      "Capital and administrative headquarters",
+      "State formation history",
+      "State flag/emblem where applicable",
+      "State area and population",
+      "District list and boundaries",
+      "Major cities and transport networks",
+      "Official and regional languages",
+      "Principal economic industries",
+      "State culture, festivals and heritage",
+      "Comparison with other states"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "City, town and village profiles",
+    "items": [
+      "Place name and alternative spellings",
+      "Classification as city, town or village where sourced",
+      "Location coordinates and map",
+      "Parent administrative area",
+      "Census population and reference year",
+      "Elevation and local geography",
+      "Postal codes where available",
+      "Founding history and significant events",
+      "Important landmarks and public institutions",
+      "Nearby places and transport connections"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Population and demographics",
+    "items": [
+      "World population by year",
+      "Population by country",
+      "Population by administrative region",
+      "City-level census population",
+      "Population density",
+      "Population pyramids",
+      "Birth, fertility and mortality rates",
+      "Life expectancy and median age",
+      "Migration and diaspora patterns",
+      "Population projections and uncertainty ranges"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Global human geography",
+    "items": [
+      "Urban versus rural populations",
+      "Megacities and metropolitan areas",
+      "Urban sprawl and settlement patterns",
+      "Population distribution drivers",
+      "Housing and living conditions",
+      "Literacy and school enrollment",
+      "Employment distribution",
+      "Human development indicators",
+      "Access to drinking water and electricity",
+      "Changing migration and urbanization trends"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "World languages",
+    "items": [
+      "Living languages versus extinct languages",
+      "Major language families",
+      "Language classification trees",
+      "Native speaker and second-language estimates",
+      "Official languages by country",
+      "Regional and minority languages",
+      "Dialects and language varieties",
+      "Endangered languages and preservation",
+      "Writing systems and scripts",
+      "Language distribution by region with source and year"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Practical geography",
+    "items": [
+      "Time zones and their history",
+      "Daylight saving time differences",
+      "International Date Line",
+      "Currencies by jurisdiction",
+      "Road driving side",
+      "Measurement and unit systems",
+      "International calling conventions",
+      "Common local greetings",
+      "Regional calendars",
+      "Geographic distance and travel-time estimators"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "India — essential knowledge",
+    "items": [
+      "National overview and geography",
+      "Indian states and union territories",
+      "All state capitals with official validation",
+      "Historical state reorganization",
+      "Indian districts and administrative codes",
+      "Census of India reference data",
+      "Major rivers, dams and mountains",
+      "Regional languages and scripts",
+      "National symbols and their meanings",
+      "Important national institutions"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Indian government hierarchy",
+    "items": [
+      "President and vice president",
+      "Prime minister and central cabinet",
+      "Lok Sabha and Rajya Sabha",
+      "Ministries and departmental responsibilities",
+      "Governors and lieutenant governors",
+      "Chief ministers and state cabinets",
+      "Legislative assemblies and councils",
+      "District administration and its officers",
+      "Municipal corporations and municipalities",
+      "Gram panchayats and rural governance"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Indian public representatives",
+    "items": [
+      "Current Lok Sabha members by constituency",
+      "Current Rajya Sabha members by state",
+      "Current MLAs by assembly constituency",
+      "MLCs where legislative councils exist",
+      "State cabinet portfolio directories",
+      "Municipal representatives where publicly listed",
+      "Current party affiliations",
+      "Election results and terms",
+      "Historical officeholders",
+      "Official public profile links and verification dates"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Governments around the world",
+    "items": [
+      "Head of state versus head of government",
+      "Presidents and prime ministers directory",
+      "Monarchs and constitutional monarchies",
+      "Federal versus unitary governments",
+      "Parliamentary versus presidential systems",
+      "National cabinets and ministries",
+      "Regional governors and premiers",
+      "Parliamentary chamber membership",
+      "Mayors and local authorities",
+      "National election cycles and government structures"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Political compensation",
+    "items": [
+      "Official president salary rates",
+      "Prime minister remuneration",
+      "Monarch compensation where disclosed",
+      "National legislator base salaries",
+      "State legislator base salaries",
+      "Governor and chief minister rates",
+      "Cabinet minister remuneration",
+      "Local representative remuneration",
+      "Salary versus allowances, pensions and reimbursements",
+      "Effective dates, currency and primary statutory citations"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Constitutions and civic literacy",
+    "items": [
+      "What constitutions do",
+      "Indian constitutional structure",
+      "Fundamental rights and duties",
+      "Directive principles",
+      "Legislature, executive and judiciary",
+      "How bills become laws",
+      "Elections and voter eligibility",
+      "Constituent representation and constituency boundaries",
+      "Constitutional offices and independent institutions",
+      "Differences between central, state and local powers"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "International organizations",
+    "items": [
+      "United Nations and principal bodies",
+      "UN member and observer states",
+      "World Health Organization",
+      "UNESCO and heritage conventions",
+      "World Bank and IMF",
+      "World Trade Organization",
+      "European Union and Schengen Area distinctions",
+      "NATO and other regional alliances",
+      "G20, G7, BRICS and ASEAN",
+      "International organizations' memberships and mandates"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "History of India",
+    "items": [
+      "Indus Valley and early civilizations",
+      "Vedic period and ancient kingdoms",
+      "Mauryan and Gupta empires",
+      "Medieval Indian kingdoms",
+      "Sultanates and Mughal period",
+      "Regional empires and Sikh history",
+      "Colonial rule and resistance",
+      "Independence movement and partition",
+      "Republic and post-independence developments",
+      "Interactive timeline and historical geography"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "World history",
+    "items": [
+      "Human prehistory and migration",
+      "Agricultural revolution and early settlements",
+      "Mesopotamia and Egypt",
+      "Greek and Roman civilizations",
+      "Ancient China and East Asian civilizations",
+      "Indigenous civilizations of the Americas",
+      "Medieval empires and trading networks",
+      "Renaissance and scientific revolution",
+      "Industrial revolution and decolonization",
+      "World wars, Cold War and modern international history"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Culture and communities",
+    "items": [
+      "Religions and philosophical traditions",
+      "Cultural and regional festivals",
+      "Traditional food and culinary styles",
+      "Traditional clothing and textiles",
+      "Literature and folklore",
+      "Visual arts and architectural traditions",
+      "Music traditions and instruments, described in text",
+      "Sports and traditional games",
+      "Cultural and natural UNESCO heritage sites",
+      "Cultural etiquette and respectful cross-cultural comparisons"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Physical geography",
+    "items": [
+      "Earth's crust, mantle and core",
+      "Plate tectonics and continental drift",
+      "Mountain formation",
+      "Plains, plateaus and valleys",
+      "Deserts and dunes",
+      "Caves and underground systems",
+      "Soil types and rock cycle",
+      "Erosion, weathering and sedimentation",
+      "Islands, peninsulas and archipelagos",
+      "Glaciers and ice sheets"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Oceans and inland waters",
+    "items": [
+      "Five oceans and their boundaries",
+      "Major seas, gulfs, bays and straits",
+      "Ocean floor and underwater mountain ranges",
+      "Ocean trenches and depth records",
+      "Tides, waves and ocean currents",
+      "Marine ecosystems by depth",
+      "Major rivers and drainage basins",
+      "Lakes, reservoirs and dams",
+      "Wetlands and mangroves",
+      "Water cycle and water distribution on Earth"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Atmosphere, weather and disasters",
+    "items": [
+      "Air composition and atmospheric pressure",
+      "Local weather and climate",
+      "Global climate zones",
+      "Cloud types and formation",
+      "Rain, snow and hail",
+      "Monsoons and prevailing winds",
+      "Tropical cyclones and tornadoes",
+      "Earthquakes and tsunamis",
+      "Volcanoes and eruption types",
+      "Floods, droughts and general disaster preparedness"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Ecology and sustainability",
+    "items": [
+      "Forest, grassland and desert biomes",
+      "Food chains and food webs",
+      "Ecosystem services",
+      "Biodiversity hotspots",
+      "Endangered and extinct species",
+      "National parks and conservation areas",
+      "Carbon cycle and greenhouse effect",
+      "Climate change evidence and projections",
+      "Pollution, recycling and waste management",
+      "Sustainable development and energy transitions"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Solar system",
+    "items": [
+      "Sun structure and activity",
+      "Mercury and Venus",
+      "Earth and Moon",
+      "Mars",
+      "Jupiter and its major moons",
+      "Saturn and its rings",
+      "Uranus and Neptune",
+      "Dwarf planets and small bodies",
+      "Asteroid belt, Kuiper belt and Oort cloud",
+      "Planet sizes, orbits, gravity and atmosphere comparisons"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Stars and galaxies",
+    "items": [
+      "What a star is",
+      "Star formation and stellar nurseries",
+      "Stellar sizes, temperatures and colours",
+      "Star life cycles",
+      "Red giants and white dwarfs",
+      "Supernovae and neutron stars",
+      "Black holes and event horizons",
+      "Spiral, elliptical and irregular galaxies",
+      "Milky Way structure and Solar System location",
+      "Galaxy clusters and cosmic web"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "The universe and frontier science",
+    "items": [
+      "Big Bang theory",
+      "Age and expansion of the universe",
+      "Observable universe",
+      "Cosmic microwave background",
+      "Dark matter",
+      "Dark energy",
+      "Special and general relativity",
+      "Time dilation and gravitational waves",
+      "Exoplanets and conditions for life",
+      "Multiverse proposals, wormholes and scientific uncertainty"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Space exploration",
+    "items": [
+      "History of satellites",
+      "Human spaceflight milestones",
+      "Moon exploration",
+      "Mars missions",
+      "Solar and planetary probes",
+      "Space stations",
+      "ISRO and major Indian missions",
+      "Major international space agencies",
+      "Telescopes and astronomical observation",
+      "Space exploration timeline with mission status"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Core science",
+    "items": [
+      "Scientific method and measurement",
+      "Motion, forces and Newton's laws",
+      "Energy, work and power",
+      "Electricity and magnetism",
+      "Light, sound and waves",
+      "Atoms, molecules and bonding",
+      "Elements and periodic table",
+      "States of matter and phase changes",
+      "Chemical reactions and everyday examples",
+      "Heat, temperature and thermodynamics"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Biology and human body",
+    "items": [
+      "Cells and organelles",
+      "DNA, genes and inheritance",
+      "Evolution and species adaptation",
+      "Plant structure and photosynthesis",
+      "Animal classification",
+      "Microorganisms",
+      "Brain and nervous system",
+      "Heart, circulation and breathing",
+      "Digestion, nutrition and metabolism",
+      "Immune, skeletal, muscular and endocrine systems"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Economics and global development",
+    "items": [
+      "Nominal GDP and real GDP",
+      "GDP per capita and purchasing power",
+      "GNI, HDI and development measures",
+      "Inflation and price indexes",
+      "Unemployment and labour participation",
+      "National budgets and taxation",
+      "Government debt and deficits",
+      "Global trade and balance of payments",
+      "Agriculture, manufacturing and services",
+      "Income distribution and inequality indicators"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Money and financial literacy",
+    "items": [
+      "What money is and how it evolved",
+      "Bank accounts and banking systems",
+      "Savings, interest and compounding",
+      "Currency conversion and exchange-rate dates",
+      "Loans, credit and debt",
+      "How financial markets work",
+      "Insurance fundamentals",
+      "Budgeting and household finance",
+      "Digital payments and transaction safety",
+      "Interactive money mathematics and calculators"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Agriculture, food and resources",
+    "items": [
+      "Major crops and producing regions",
+      "Crop seasons and farming methods",
+      "Agricultural climate requirements",
+      "Irrigation systems and water use",
+      "Livestock and fisheries",
+      "Food supply chains",
+      "Minerals and mining regions",
+      "Oil, gas and coal resources",
+      "Solar, wind, hydro and other energy sources",
+      "Resource production and consumption comparisons"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Transport and infrastructure",
+    "items": [
+      "Road and highway classifications",
+      "Railway systems",
+      "Airports and aviation concepts",
+      "Ports and shipping routes",
+      "Major canals and global chokepoints",
+      "Bridges, tunnels and engineering landmarks",
+      "Urban transit systems",
+      "Power generation and distribution",
+      "Telecommunications and undersea cables",
+      "Water supply, sanitation and waste infrastructure"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Computers and technology",
+    "items": [
+      "Computer hardware and operating systems",
+      "Data, bits, bytes and storage",
+      "Internet, websites and domains",
+      "Networking and wireless communication",
+      "Smartphone and satellite technologies",
+      "Programming and algorithms",
+      "Artificial intelligence and machine learning",
+      "Robotics and automation",
+      "Cybersecurity and personal digital safety",
+      "Emerging technologies and evidence-based explainers"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Health and everyday knowledge",
+    "items": [
+      "Hygiene and food safety principles",
+      "Basics of nutrition and hydration",
+      "Sleep and circadian rhythms",
+      "Exercise and physical activity fundamentals",
+      "How vaccines and medicines work conceptually",
+      "Public health systems and health indicators",
+      "Digital health literacy and misinformation awareness",
+      "General emergency preparedness",
+      "Units, measurements and percentages",
+      "Practical science behind common household objects"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "World atlas interaction",
+    "items": [
+      "Rotatable globe",
+      "Country zoom and hover details",
+      "Multi-level region-to-village drill-down",
+      "Clickable national and regional capitals",
+      "Physical geography map",
+      "Terrain and elevation map",
+      "Population density layer",
+      "Language and cultural distribution layers",
+      "Political and administrative boundary layers",
+      "Map-based search and location comparison"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Visual scientific simulations",
+    "items": [
+      "Animated Earth rotation and seasons",
+      "Moon phases and eclipses",
+      "Solar system orbit explorer",
+      "Planet scale comparison",
+      "Universe distance-scale journey",
+      "Ocean depth and pressure visualizer",
+      "Plate tectonic movement",
+      "Weather and water-cycle simulation",
+      "Interactive human anatomy explorer",
+      "Periodic table with element properties"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Comparisons and data tools",
+    "items": [
+      "Compare any two countries",
+      "Compare any two states or regions",
+      "Compare population over time",
+      "Compare land areas visually",
+      "Compare economies at common reference years",
+      "Compare language profiles",
+      "Compare government structures",
+      "Compare salaries with currency and dates",
+      "Customize chart metrics and date ranges",
+      "Export/share comparison summaries"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Learning modes and assessments",
+    "items": [
+      "Structured chapters and prerequisites",
+      "Beginner, intermediate and advanced tracks",
+      "Short, five-minute knowledge lessons",
+      "Comprehensive subject courses",
+      "Diagrams with tap-to-explain labels",
+      "Multiple-choice tests",
+      "Map placement challenges",
+      "Matching and sorting exercises",
+      "Fill-in-the-blank and recall practice",
+      "Answer explanations with linked source lessons"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Learning games",
+    "items": [
+      "Guess the capital",
+      "Identify the flag",
+      "Locate a country on a map",
+      "Identify a state or district",
+      "Guess a planet from clues",
+      "Match countries to languages",
+      "Sort historical events chronologically",
+      "Science fact-or-myth challenge",
+      "Timed knowledge tournaments",
+      "Endless adaptive question mode"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Progress and personalization",
+    "items": [
+      "Local learner profiles without mandatory sign-in",
+      "Choose interests and knowledge level",
+      "Personalized homepage",
+      "Daily and weekly learning goals",
+      "XP, levels and achievement badges",
+      "Mastery progress by subject",
+      "Mistake history and weak-topic practice",
+      "Spaced repetition flashcards",
+      "Continue from last lesson",
+      "Exportable learning progress"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Search and knowledge navigation",
+    "items": [
+      "Unified search across data, lessons and categories",
+      "Natural sentence search",
+      "Hindi and Hinglish search",
+      "Transliteration-aware search",
+      "Voice-assisted search where supported",
+      "Spell correction and aliases",
+      "Instant suggestions and quick facts",
+      "Related questions and cross-subject recommendations",
+      "Breadcrumbs and hierarchical navigation",
+      "Shareable deep links to individual topics"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Language and accessibility",
+    "items": [
+      "Complete English interface",
+      "Complete Hindi interface",
+      "Complete conversational Hinglish interface",
+      "Trilingual original lessons and quizzes",
+      "Switch languages without losing reading position",
+      "Preserve original spelling of proper names",
+      "Read-aloud lessons with compatible device voices",
+      "Adjustable font size and reading layout",
+      "Screen reader and keyboard interaction",
+      "High contrast and reduced-motion settings"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Design system and motion",
+    "items": [
+      "Distinct visual identity for each subject",
+      "Custom illustrated subject icons",
+      "Animated category and hero illustrations",
+      "Animated chapter and page transitions",
+      "Playful but accessible navigation",
+      "Expandable diagrams and detail panels",
+      "Interactive chart and map motion",
+      "Clear button, loading, empty and error states",
+      "Adaptive desktop, tablet and mobile design",
+      "Light, dark and high-contrast themes"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Offline-first PWA",
+    "items": [
+      "Installation instructions per platform",
+      "Preloaded essential knowledge without first-download dependency",
+      "Downloadable subject knowledge packs",
+      "Downloadable country and regional data",
+      "Search downloaded content offline",
+      "Offline lessons, tests and saved progress",
+      "Download status, size and resume support",
+      "Delete individual offline packs",
+      "Storage availability checks and graceful errors",
+      "Safe updates preserving all existing local data"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Knowledge and reference architecture",
+    "items": [
+      "Common schema for geography and government entities",
+      "Persistent identifiers for all records",
+      "Relationship links between subjects",
+      "Separate historical and current facts",
+      "Record dates, units and geographic scope",
+      "Mark unknown and unavailable data accurately",
+      "Differentiate official facts and estimates",
+      "Document sources and licensing per dataset",
+      "Detect duplicates, missing parents and mismatched records",
+      "Version datasets separately from the PWA shell"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Maintaining current information",
+    "items": [
+      "Updateable government directory",
+      "Verify current officeholders against primary sources",
+      "Track elections and changes in office",
+      "Update legislative rosters without overwriting historical terms",
+      "Update statutory compensation and effective dates",
+      "Update demographic datasets when new releases arrive",
+      "Refresh economic and development indicators",
+      "Flag conflicting sources for review",
+      "Show when a dataset was checked and published",
+      "User-submitted correction reports with privacy safeguards"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Engineering and quality assurance",
+    "items": [
+      "Test fresh installation and first-launch experience",
+      "Verify core navigation at different screen sizes",
+      "Verify search across all three languages",
+      "Test keyboard and touch controls",
+      "Validate offline upgrades and data migration",
+      "Check broken links and missing files",
+      "Benchmark map and data performance on modest devices",
+      "Test slow-network and disconnected states",
+      "Audit accessibility and contrast",
+      "Automated regression checklist before each public release"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Public release and long-term vision",
+    "items": [
+      "Public GitHub repository and documented architecture",
+      "Free access with no mandatory ads or subscription",
+      "Transparent version history",
+      "Public coverage dashboard showing what is complete",
+      "Published update dates for changing content",
+      "Offline knowledge library growth roadmap",
+      "Custom collections for students and curious adults",
+      "Competitive exam preparation modules",
+      "Knowledge pathways connecting Earth, humanity, science and space",
+      "Major quality-focused releases rather than frequent rushed updates"
+    ]
+  }
+]
